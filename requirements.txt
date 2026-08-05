@@ -1,0 +1,6 @@
+customtkinter>=5.2.2
+playwright>=1.44.0
+APScheduler>=3.10.4
+SQLAlchemy>=2.0.30
+plyer>=2.1.0
+tkcalendar>=1.6.1

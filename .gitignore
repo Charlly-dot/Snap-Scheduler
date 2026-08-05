@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+database/*.db
+database/*.sqlite
+logs/*.log*
+.browser_profile/
+*.egg-info/
+.DS_Store
